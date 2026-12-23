@@ -63,7 +63,7 @@ export default function App() {
         applyPageSeo({
           title: 'Couverture ardoise, Zinguerie & Charpente (29) | Lobry Paul Couverture',
           description:
-            'Couverture ardoise et chaume, zinguerie, gouttières zinc, charpente, pose de Velux, recherche de fuites et démoussage à Quimperlé (29300) et alentours. 07 80 46 60 17.',
+            'Couverture ardoise et chaume, zinguerie, gouttières zinc, charpente, pose de Velux, recherche de fuites et démoussage à Quimperlé (29300) et alentours. 07 80 30 94 59.',
           route,
           breadcrumbs: [
             { name: 'Accueil', route: '/' },
@@ -75,7 +75,7 @@ export default function App() {
         applyPageSeo({
           title: 'Bardage bois/alu, Maintenance & Démoussage (29) | Lobry Paul Couverture',
           description:
-            'Pose de bardage bois et aluminium, maintenance de couverture et gouttières, nettoyage/démoussage d’ardoises et reprise d’étanchéité autour de Quimperlé. 07 80 46 60 17.',
+            'Pose de bardage bois et aluminium, maintenance de couverture et gouttières, nettoyage/démoussage d’ardoises et reprise d’étanchéité autour de Quimperlé. 07 80 30 94 59.',
           route,
           breadcrumbs: [
             { name: 'Accueil', route: '/' },
@@ -99,7 +99,7 @@ export default function App() {
         applyPageSeo({
           title: 'Zone d’Intervention Pays de Quimperlé (29 & 56) | Lobry Paul Couverture',
           description:
-            '20 communes autour de Quimperlé : Tréméven, Mellac, Baye, Rédené, Clohars-Carnoët, Moëlan-sur-Mer, Riec-sur-Bélon, Bannalec, Scaër, Pont-Scorff, Guidel, Caudan. 07 80 46 60 17.',
+            '20 communes autour de Quimperlé : Tréméven, Mellac, Baye, Rédené, Clohars-Carnoët, Moëlan-sur-Mer, Riec-sur-Bélon, Bannalec, Scaër, Pont-Scorff, Guidel, Caudan. 07 80 30 94 59.',
           route,
           breadcrumbs: [
             { name: 'Accueil', route: '/' },
@@ -111,7 +111,7 @@ export default function App() {
         applyPageSeo({
           title: 'Contact & Devis Gratuit | Lobry Paul Couverture Quimperlé (29)',
           description:
-            'Demandez un devis gratuit auprès de Lobry Paul Couverture au 19 place Saint-Michel, 29300 Quimperlé. Téléphone : 07 80 46 60 17 (4,8/5 sur 108 avis Google).',
+            'Demandez un devis gratuit auprès de Lobry Paul Couverture au 19 place Saint-Michel, 29300 Quimperlé. Téléphone : 07 80 30 94 59 (4,8/5 sur 108 avis Google).',
           route,
           breadcrumbs: [
             { name: 'Accueil', route: '/' },
@@ -135,7 +135,7 @@ export default function App() {
         applyPageSeo({
           title: 'Lobry Paul Couverture | Couvreur à Quimperlé (29300) · 4,8/5 (108 avis)',
           description:
-            'Artisan couvreur à Quimperlé (29300) : couverture ardoise et chaume, zinguerie, charpente, Velux, recherche de fuites et démoussage dans le Pays de Quimperlé (29 & 56). 07 80 46 60 17.',
+            'Artisan couvreur à Quimperlé (29300) : couverture ardoise et chaume, zinguerie, charpente, Velux, recherche de fuites et démoussage dans le Pays de Quimperlé (29 & 56). 07 80 30 94 59.',
           route: '/',
           faqs: HOME_FAQS,
         });

@@ -438,7 +438,7 @@ function buildCity(seed: CitySeed): CitySeoPage {
     distanceFromBase: seed.distanceFromBase,
     driveTime: seed.driveTime,
     seoTitle: `Couvreur à ${seed.name} (${seed.postalCode}) | Lobry Paul Couverture`,
-    metaDescription: `Artisan couvreur à ${seed.name} (${seed.postalCode}, ${deptShort}) : couverture ardoise, zinguerie, gouttières, charpente, Velux, démoussage et fuites. 4,8/5 (108 avis Google). 07 80 46 60 17.`,
+    metaDescription: `Artisan couvreur à ${seed.name} (${seed.postalCode}, ${deptShort}) : couverture ardoise, zinguerie, gouttières, charpente, Velux, démoussage et fuites. 4,8/5 (108 avis Google). 07 80 30 94 59.`,
     h1:
       seed.slug === 'quimperle'
         ? `Artisan couvreur à Quimperlé (29300)`
@@ -489,8 +489,8 @@ function buildCity(seed: CitySeed): CitySeoPage {
         question: `Intervenez-vous rapidement à ${seed.name} (${seed.postalCode}) ?`,
         answer:
           seed.slug === 'quimperle'
-            ? 'Oui, le siège de Lobry Paul Couverture est situé au 19 place Saint-Michel à Quimperlé. Appelez le 07 80 46 60 17 du lundi au vendredi de 8h à 20h et le samedi de 9h à 19h.'
-            : `Oui, ${seed.name} se trouve à ${seed.distanceFromBase.toLowerCase()} (${seed.driveTime}) de notre base à Quimperlé. Appelez le 07 80 46 60 17 pour convenir d’une visite de diagnostic.`,
+            ? 'Oui, le siège de Lobry Paul Couverture est situé au 19 place Saint-Michel à Quimperlé. Appelez le 07 80 30 94 59 du lundi au vendredi de 8h à 20h et le samedi de 9h à 19h.'
+            : `Oui, ${seed.name} se trouve à ${seed.distanceFromBase.toLowerCase()} (${seed.driveTime}) de notre base à Quimperlé. Appelez le 07 80 30 94 59 pour convenir d’une visite de diagnostic.`,
       },
       {
         question: `Le devis est-il gratuit pour un chantier à ${seed.name} ?`,

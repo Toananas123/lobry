@@ -47,16 +47,10 @@ export function LegalPage({ onNavigate }: LegalPageProps) {
               <strong>Début d’activité enregistré :</strong> <span className="tabular-nums">{SITE_INFO.rneStartDate}</span> ({SITE_INFO.rcsNote})<br />
               <strong>Adresse au registre &amp; fiche Google :</strong> {SITE_INFO.streetAddress}, {SITE_INFO.postalCode} {SITE_INFO.city}, France.<br />
               <strong>Adresse secondaire mentionnée sur le site historique :</strong> {SITE_INFO.siteAddress}.<br />
-              <strong>Téléphone principal (site officiel) :</strong>{' '}
+              <strong>Téléphone :</strong>{' '}
               <a href={SITE_INFO.phoneHref} className="text-red-700 font-semibold tabular-nums">
                 {SITE_INFO.phoneDisplay}
               </a>
-              <br />
-              <strong>Numéro secondaire (annuaires) :</strong>{' '}
-              <a href={SITE_INFO.phoneSecondaryHref} className="text-red-700 font-semibold tabular-nums">
-                {SITE_INFO.phoneSecondaryDisplay}
-              </a>{' '}
-              <span className="text-xs text-neutral-500">({SITE_INFO.phoneSecondaryNote})</span>
               <br />
               <strong>Horaires :</strong> {SITE_INFO.hoursDetail}.
             </p>

@@ -14,12 +14,9 @@ export const SITE_INFO = {
   googleReviewCount: 108,
   slogan:
     'Artisan couvreur à Quimperlé (29300) et dans le Pays de Quimperlé : couverture ardoise et chaume, zinguerie, charpente, recherche de fuites, démoussage et rénovation de toiture.',
-  phoneDisplay: '07 80 46 60 17',
-  phoneHref: 'tel:+33780466017',
-  phoneSchema: '+33780466017',
-  phoneSecondaryDisplay: '07 80 30 94 59',
-  phoneSecondaryHref: 'tel:+33780309459',
-  phoneSecondaryNote: 'Numéro affiché sur PagesJaunes et Cylex',
+  phoneDisplay: '07 80 30 94 59',
+  phoneHref: 'tel:+33780309459',
+  phoneSchema: '+33780309459',
   email: '',
   emailHref: '',
   websiteUrl: 'https://www.lobry-couverture29.fr',
@@ -472,7 +469,7 @@ export const PROCESS_STEPS = [
     number: '01',
     title: 'Appel ou demande de devis',
     description:
-      'Contactez Lobry Paul Couverture au 07 80 46 60 17 ou utilisez le formulaire en précisant votre commune et le type de travaux.',
+      'Contactez Lobry Paul Couverture au 07 80 30 94 59 ou utilisez le formulaire en précisant votre commune et le type de travaux.',
   },
   {
     number: '02',
@@ -508,7 +505,7 @@ export const VERIFIED_COMMITMENTS = [
   {
     title: 'Horaires étendus du lundi au samedi',
     detail:
-      'Joignable du lundi au vendredi de 08h00 à 20h00 et le samedi de 09h00 à 19h00 au 07 80 46 60 17.',
+      'Joignable du lundi au vendredi de 08h00 à 20h00 et le samedi de 09h00 à 19h00 au 07 80 30 94 59.',
   },
   {
     title: 'Devis gratuit & attestations sur demande',
@@ -531,7 +528,7 @@ export const HOME_FAQS = [
   {
     question: 'Quels sont les horaires d’ouverture et le numéro de contact ?',
     answer:
-      'Lobry Paul Couverture est joignable du lundi au vendredi de 08h00 à 20h00 et le samedi de 09h00 à 19h00 au 07 80 46 60 17. Vous pouvez également déposer une demande de devis gratuit via le formulaire en ligne.',
+      'Lobry Paul Couverture est joignable du lundi au vendredi de 08h00 à 20h00 et le samedi de 09h00 à 19h00 au 07 80 30 94 59. Vous pouvez également déposer une demande de devis gratuit via le formulaire en ligne.',
   },
   {
     question: 'Quelle est l’adresse officielle de l’entreprise ?',

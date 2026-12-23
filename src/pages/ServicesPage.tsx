@@ -47,7 +47,7 @@ const FACADE_FAQS: FaqEntry[] = [
   {
     question: 'Comment demander un devis pour un démoussage ou une reprise d’étanchéité ?',
     answer:
-      'Appelez directement le 07 80 46 60 17 du lundi au vendredi de 8h à 20h et le samedi de 9h à 19h, ou remplissez le formulaire ci-dessous.',
+      'Appelez directement le 07 80 30 94 59 du lundi au vendredi de 8h à 20h et le samedi de 9h à 19h, ou remplissez le formulaire ci-dessous.',
   },
 ];
 
